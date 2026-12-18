@@ -9,12 +9,9 @@ Toàn bộ dùng xử lý ảnh cổ điển với OpenCV + NumPy, **không dùn
 
 ## Thành viên
 
-| MSSV | Họ và tên | Phụ trách chính |
-|---|---|---|
-| 52400233 | Nguyễn Văn Tâm | |
-| 52400207 | Phạm Nguyễn Tuấn Kiệt | |
-| 52400042 | Lê Trung Bảo | Theo dõi đối tượng (tracking) và xử lý video vào/ra |
-| 52400246 | Trần Trung Tín | |
+Nguyễn Văn Tâm · Phạm Nguyễn Tuấn Kiệt · Lê Trung Bảo · Trần Trung Tín
+
+**Phần tôi phụ trách (Lê Trung Bảo):** theo dõi đối tượng qua các frame (tracking) và xử lý video đầu vào/đầu ra.
 
 ## Cách hoạt động
 
