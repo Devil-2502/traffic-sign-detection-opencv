@@ -7,6 +7,8 @@ Chương trình đọc video quay từ xe đang chạy, tìm mọi biển báo g
 
 Toàn bộ dùng xử lý ảnh cổ điển với OpenCV + NumPy, **không dùng deep learning**.
 
+![Demo: phát hiện và nhận dạng biển báo](docs/demo.gif)
+
 ## Thành viên
 
 Nguyễn Văn Tâm · Phạm Nguyễn Tuấn Kiệt · Lê Trung Bảo · Trần Trung Tín
